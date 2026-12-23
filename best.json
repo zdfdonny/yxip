@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19 10:33:48 +0800",
+  "generated_at": "2026-12-23 14:57:52 +0800",
   "top_n": 50,
   "scoring": {
     "latency": 0.65,
@@ -16,66 +16,26 @@
   "entries": [
     {
       "rank": 1,
-      "endpoint": "103.143.81.178:443",
-      "ip": "103.143.81.178",
+      "endpoint": "149.104.6.15:443",
+      "ip": "149.104.6.15",
       "port": 443,
       "kind": "relay",
       "region": "HK",
       "label": "HK",
-      "country": "香港",
-      "city": "大角咀",
-      "isp": "Lucidacloud Limited",
-      "asn": "AS139659 LUCIDACLOUD LIMITED",
-      "rtt_ms": 63.33,
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "Cogent Communications",
+      "asn": "AS932 XNNET LLC",
+      "rtt_ms": 36.96,
       "success_rate": 1.0,
-      "score": 60.88,
+      "score": 71.84,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:103.143.81.178:443"
+      "stable_id": "relay:149.104.6.15:443"
     },
     {
       "rank": 2,
-      "endpoint": "193.134.209.165:443",
-      "ip": "193.134.209.165",
-      "port": 443,
-      "kind": "relay",
-      "region": "HK",
-      "label": "HK",
-      "country": "香港",
-      "city": "香港",
-      "isp": "Lucidacloud Limited",
-      "asn": "AS139659 LUCIDACLOUD LIMITED",
-      "rtt_ms": 70.33,
-      "success_rate": 1.0,
-      "score": 58.42,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:193.134.209.165:443"
-    },
-    {
-      "rank": 3,
-      "endpoint": "45.152.65.100:443",
-      "ip": "45.152.65.100",
-      "port": 443,
-      "kind": "relay",
-      "region": "HK",
-      "label": "HK",
-      "country": "英国",
-      "city": "伦敦",
-      "isp": "Lucidacloud Limited",
-      "asn": "AS139659 LUCIDACLOUD LIMITED",
-      "rtt_ms": 77.38,
-      "success_rate": 1.0,
-      "score": 56.12,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:45.152.65.100:443"
-    },
-    {
-      "rank": 4,
       "endpoint": "149.104.27.213:443",
       "ip": "149.104.27.213",
       "port": 443,
@@ -86,33 +46,73 @@
       "city": "新加坡",
       "isp": "Cogent Communications",
       "asn": "AS139659 LUCIDACLOUD LIMITED",
-      "rtt_ms": 77.49,
+      "rtt_ms": 53.95,
       "success_rate": 1.0,
-      "score": 56.09,
+      "score": 64.45,
       "sources": [
         "zip"
       ],
       "stable_id": "relay:149.104.27.213:443"
     },
     {
-      "rank": 5,
-      "endpoint": "161.117.181.127:443",
-      "ip": "161.117.181.127",
+      "rank": 3,
+      "endpoint": "38.147.171.13:443",
+      "ip": "38.147.171.13",
       "port": 443,
       "kind": "relay",
-      "region": "SG",
-      "label": "SG",
-      "country": "新加坡",
-      "city": "新加坡",
-      "isp": "Alibaba.com Singapore E-Commerce Private Limited",
-      "asn": "AS45102 Alibaba (US) Technology Co., Ltd.",
-      "rtt_ms": 73.09,
-      "success_rate": 0.67,
-      "score": 50.49,
+      "region": "HK",
+      "label": "HK",
+      "country": "香港",
+      "city": "旺角",
+      "isp": "Lucidacloud Limited",
+      "asn": "AS139659 LUCIDACLOUD LIMITED",
+      "rtt_ms": 57.23,
+      "success_rate": 1.0,
+      "score": 63.17,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:161.117.181.127:443"
+      "stable_id": "relay:38.147.171.13:443"
+    },
+    {
+      "rank": 4,
+      "endpoint": "149.104.28.62:8443",
+      "ip": "149.104.28.62",
+      "port": 8443,
+      "kind": "relay",
+      "region": "HK",
+      "label": "HK",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "Cogent Communications",
+      "asn": "AS139659 LUCIDACLOUD LIMITED",
+      "rtt_ms": 58.12,
+      "success_rate": 1.0,
+      "score": 62.83,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:149.104.28.62:8443"
+    },
+    {
+      "rank": 5,
+      "endpoint": "122.10.119.252:443",
+      "ip": "122.10.119.252",
+      "port": 443,
+      "kind": "relay",
+      "region": "HK",
+      "label": "HK",
+      "country": "香港",
+      "city": "旺角",
+      "isp": "XinYuan Interconnect (Hong Kong) Ltd",
+      "asn": "AS24544 Law's Cloud Infrastructure Limited",
+      "rtt_ms": 61.48,
+      "success_rate": 1.0,
+      "score": 61.56,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:122.10.119.252:443"
     },
     {
       "rank": 6,
@@ -126,9 +126,9 @@
       "city": "首尔特别市",
       "isp": "SK Broadband Co Ltd",
       "asn": "AS9318 SK Broadband Co Ltd",
-      "rtt_ms": 100.69,
+      "rtt_ms": 77.34,
       "success_rate": 1.0,
-      "score": 49.56,
+      "score": 56.13,
       "sources": [
         "zip"
       ],
@@ -136,166 +136,26 @@
     },
     {
       "rank": 7,
-      "endpoint": "38.55.198.250:443",
-      "ip": "38.55.198.250",
-      "port": 443,
+      "endpoint": "123.111.169.70:2053",
+      "ip": "123.111.169.70",
+      "port": 2053,
       "kind": "relay",
-      "region": "HK",
-      "label": "HK",
-      "country": "香港",
-      "city": "香港",
-      "isp": "Cogent Communications",
-      "asn": "AS139659 LUCIDACLOUD LIMITED",
-      "rtt_ms": 77.25,
-      "success_rate": 0.67,
-      "score": 49.14,
+      "region": "KR",
+      "label": "KR",
+      "country": "韩国",
+      "city": "首尔特别市",
+      "isp": "SK Broadband Co Ltd",
+      "asn": "AS9318 SK Broadband Co Ltd",
+      "rtt_ms": 78.09,
+      "success_rate": 1.0,
+      "score": 55.9,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:38.55.198.250:443"
+      "stable_id": "relay:123.111.169.70:2053"
     },
     {
       "rank": 8,
-      "endpoint": "13.158.71.221:443",
-      "ip": "13.158.71.221",
-      "port": 443,
-      "kind": "relay",
-      "region": "JP",
-      "label": "JP",
-      "country": "日本",
-      "city": "東京都",
-      "isp": "Amazon.com",
-      "asn": "AS16509 Amazon.com, Inc.",
-      "rtt_ms": 105.91,
-      "success_rate": 1.0,
-      "score": 48.29,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:13.158.71.221:443"
-    },
-    {
-      "rank": 9,
-      "endpoint": "13.230.247.88:443",
-      "ip": "13.230.247.88",
-      "port": 443,
-      "kind": "relay",
-      "region": "JP",
-      "label": "JP",
-      "country": "日本",
-      "city": "東京都",
-      "isp": "Amazon.com, Inc.",
-      "asn": "AS16509 Amazon.com, Inc.",
-      "rtt_ms": 106.25,
-      "success_rate": 1.0,
-      "score": 48.21,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:13.230.247.88:443"
-    },
-    {
-      "rank": 10,
-      "endpoint": "13.196.179.169:443",
-      "ip": "13.196.179.169",
-      "port": 443,
-      "kind": "relay",
-      "region": "JP",
-      "label": "JP",
-      "country": "日本",
-      "city": "東京都",
-      "isp": "Amazon.com, Inc.",
-      "asn": "AS16509 Amazon.com, Inc.",
-      "rtt_ms": 112.96,
-      "success_rate": 1.0,
-      "score": 46.67,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:13.196.179.169:443"
-    },
-    {
-      "rank": 11,
-      "endpoint": "103.167.151.85:8443",
-      "ip": "103.167.151.85",
-      "port": 8443,
-      "kind": "relay",
-      "region": "SG",
-      "label": "SG",
-      "country": "新加坡",
-      "city": "新加坡",
-      "isp": "HostHatch",
-      "asn": "AS63473 HostHatch, LLC",
-      "rtt_ms": 113.93,
-      "success_rate": 1.0,
-      "score": 46.46,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:103.167.151.85:8443"
-    },
-    {
-      "rank": 12,
-      "endpoint": "160.16.120.16:443",
-      "ip": "160.16.120.16",
-      "port": 443,
-      "kind": "relay",
-      "region": "JP",
-      "label": "JP",
-      "country": "日本",
-      "city": "东京",
-      "isp": "SAKURA Internet Inc.",
-      "asn": "AS9370 SAKURA Internet Inc.",
-      "rtt_ms": 114.24,
-      "success_rate": 1.0,
-      "score": 46.39,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:160.16.120.16:443"
-    },
-    {
-      "rank": 13,
-      "endpoint": "14.137.235.154:443",
-      "ip": "14.137.235.154",
-      "port": 443,
-      "kind": "relay",
-      "region": "JP",
-      "label": "JP",
-      "country": "日本",
-      "city": "东京",
-      "isp": "Internet Initiative Japan Inc.",
-      "asn": "AS2497 Internet Initiative Japan Inc.",
-      "rtt_ms": 115.24,
-      "success_rate": 1.0,
-      "score": 46.17,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:14.137.235.154:443"
-    },
-    {
-      "rank": 14,
-      "endpoint": "13.231.221.179:443",
-      "ip": "13.231.221.179",
-      "port": 443,
-      "kind": "relay",
-      "region": "JP",
-      "label": "JP",
-      "country": "日本",
-      "city": "東京都",
-      "isp": "Amazon.com, Inc.",
-      "asn": "AS16509 Amazon.com, Inc.",
-      "rtt_ms": 116.39,
-      "success_rate": 1.0,
-      "score": 45.93,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:13.231.221.179:443"
-    },
-    {
-      "rank": 15,
       "endpoint": "126.217.78.118:443",
       "ip": "126.217.78.118",
       "port": 443,
@@ -306,36 +166,136 @@
       "city": "Minato",
       "isp": "SoftBank Corp.",
       "asn": "AS17676 SoftBank Corp.",
-      "rtt_ms": 119.31,
+      "rtt_ms": 83.21,
       "success_rate": 1.0,
-      "score": 45.31,
+      "score": 54.33,
       "sources": [
         "zip"
       ],
       "stable_id": "relay:126.217.78.118:443"
     },
     {
-      "rank": 16,
-      "endpoint": "13.115.139.162:443",
-      "ip": "13.115.139.162",
+      "rank": 9,
+      "endpoint": "38.190.210.250:443",
+      "ip": "38.190.210.250",
+      "port": 443,
+      "kind": "relay",
+      "region": "HK",
+      "label": "HK",
+      "country": "香港",
+      "city": "大窝口",
+      "isp": "Cogent Communications",
+      "asn": "AS133199 SonderCloud Limited",
+      "rtt_ms": 87.49,
+      "success_rate": 1.0,
+      "score": 53.09,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:38.190.210.250:443"
+    },
+    {
+      "rank": 10,
+      "endpoint": "45.78.54.153:8443",
+      "ip": "45.78.54.153",
+      "port": 8443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "大阪市",
+      "isp": "IT7 Networks Inc",
+      "asn": "AS25820 IT7 Networks Inc",
+      "rtt_ms": 89.67,
+      "success_rate": 1.0,
+      "score": 52.47,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:45.78.54.153:8443"
+    },
+    {
+      "rank": 11,
+      "endpoint": "147.79.20.177:443",
+      "ip": "147.79.20.177",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "东京",
+      "isp": "ByteVirt LLC",
+      "asn": "AS212336 ByteVirt LLC",
+      "rtt_ms": 102.49,
+      "success_rate": 1.0,
+      "score": 49.11,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:147.79.20.177:443"
+    },
+    {
+      "rank": 12,
+      "endpoint": "35.74.79.196:443",
+      "ip": "35.74.79.196",
       "port": 443,
       "kind": "relay",
       "region": "JP",
       "label": "JP",
       "country": "日本",
       "city": "東京都",
-      "isp": "Amazon Technologies Inc",
+      "isp": "Amazon.com, Inc.",
       "asn": "AS16509 Amazon.com, Inc.",
-      "rtt_ms": 120.28,
+      "rtt_ms": 103.32,
       "success_rate": 1.0,
-      "score": 45.11,
+      "score": 48.91,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:13.115.139.162:443"
+      "stable_id": "relay:35.74.79.196:443"
     },
     {
-      "rank": 17,
+      "rank": 13,
+      "endpoint": "13.231.221.179:443",
+      "ip": "13.231.221.179",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "東京都",
+      "isp": "Amazon.com, Inc.",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 106.71,
+      "success_rate": 1.0,
+      "score": 48.1,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:13.231.221.179:443"
+    },
+    {
+      "rank": 14,
+      "endpoint": "45.192.201.140:443",
+      "ip": "45.192.201.140",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "东京",
+      "isp": "Acck LLC",
+      "asn": "AS401615 ACCK LLC",
+      "rtt_ms": 107.29,
+      "success_rate": 1.0,
+      "score": 47.96,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:45.192.201.140:443"
+    },
+    {
+      "rank": 15,
       "endpoint": "13.231.172.130:443",
       "ip": "13.231.172.130",
       "port": 443,
@@ -346,76 +306,176 @@
       "city": "東京都",
       "isp": "Amazon.com, Inc.",
       "asn": "AS16509 Amazon.com, Inc.",
-      "rtt_ms": 121.2,
+      "rtt_ms": 108.36,
       "success_rate": 1.0,
-      "score": 44.92,
+      "score": 47.71,
       "sources": [
         "zip"
       ],
       "stable_id": "relay:13.231.172.130:443"
     },
     {
-      "rank": 18,
-      "endpoint": "103.201.130.126:443",
-      "ip": "103.201.130.126",
+      "rank": 16,
+      "endpoint": "13.158.86.30:443",
+      "ip": "13.158.86.30",
       "port": 443,
       "kind": "relay",
       "region": "JP",
       "label": "JP",
       "country": "日本",
       "city": "東京都",
-      "isp": "xTom Limited",
-      "asn": "AS3258 xTom Japan Corporation",
-      "rtt_ms": 139.37,
+      "isp": "Amazon.com",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 108.55,
       "success_rate": 1.0,
-      "score": 41.54,
+      "score": 47.67,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:103.201.130.126:443"
+      "stable_id": "relay:13.158.86.30:443"
+    },
+    {
+      "rank": 17,
+      "endpoint": "54.168.245.61:443",
+      "ip": "54.168.245.61",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "東京都",
+      "isp": "Amazon Technologies Inc.",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 108.84,
+      "success_rate": 1.0,
+      "score": 47.6,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:54.168.245.61:443"
+    },
+    {
+      "rank": 18,
+      "endpoint": "35.78.243.103:443",
+      "ip": "35.78.243.103",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "東京都",
+      "isp": "Amazon.com, Inc.",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 109.8,
+      "success_rate": 1.0,
+      "score": 47.38,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:35.78.243.103:443"
     },
     {
       "rank": 19,
-      "endpoint": "139.180.159.58:443",
-      "ip": "139.180.159.58",
+      "endpoint": "103.69.128.221:443",
+      "ip": "103.69.128.221",
       "port": 443,
+      "kind": "relay",
+      "region": "HK",
+      "label": "HK",
+      "country": "巴基斯坦",
+      "city": "拉合尔",
+      "isp": "SIBERFY (PRIVATE) LIMITED",
+      "asn": "AS43969 Prinode AB",
+      "rtt_ms": 118.48,
+      "success_rate": 1.0,
+      "score": 45.49,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:103.69.128.221:443"
+    },
+    {
+      "rank": 20,
+      "endpoint": "103.167.151.85:8443",
+      "ip": "103.167.151.85",
+      "port": 8443,
       "kind": "relay",
       "region": "SG",
       "label": "SG",
       "country": "新加坡",
       "city": "新加坡",
-      "isp": "SGP VULTR",
-      "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 185.99,
+      "isp": "HostHatch",
+      "asn": "AS63473 HostHatch, LLC",
+      "rtt_ms": 121.03,
       "success_rate": 1.0,
-      "score": 35.21,
+      "score": 44.96,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:139.180.159.58:443"
+      "stable_id": "relay:103.167.151.85:8443"
     },
     {
-      "rank": 20,
-      "endpoint": "2.27.132.136:443",
-      "ip": "2.27.132.136",
+      "rank": 21,
+      "endpoint": "45.135.119.123:443",
+      "ip": "45.135.119.123",
       "port": 443,
       "kind": "relay",
       "region": "HK",
       "label": "HK",
-      "country": "德国",
-      "city": "法兰克福",
-      "isp": "Geoscry Network LLC",
-      "asn": "AS402279 Geoscry Network LLC",
-      "rtt_ms": 187.1,
+      "country": "香港",
+      "city": "尖沙咀",
+      "isp": "Xnnet LLC",
+      "asn": "AS6134 XNNET LLC",
+      "rtt_ms": 123.91,
       "success_rate": 1.0,
-      "score": 35.1,
+      "score": 44.38,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:2.27.132.136:443"
+      "stable_id": "relay:45.135.119.123:443"
     },
     {
-      "rank": 21,
+      "rank": 22,
+      "endpoint": "68.64.182.205:443",
+      "ip": "68.64.182.205",
+      "port": 443,
+      "kind": "relay",
+      "region": "HK",
+      "label": "HK",
+      "country": "香港",
+      "city": "香港",
+      "isp": "LucidaCloud Limited",
+      "asn": "AS139659 LUCIDACLOUD LIMITED",
+      "rtt_ms": 97.01,
+      "success_rate": 0.67,
+      "score": 43.48,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:68.64.182.205:443"
+    },
+    {
+      "rank": 23,
+      "endpoint": "193.134.209.165:443",
+      "ip": "193.134.209.165",
+      "port": 443,
+      "kind": "relay",
+      "region": "HK",
+      "label": "HK",
+      "country": "香港",
+      "city": "香港",
+      "isp": "Lucidacloud Limited",
+      "asn": "AS139659 LUCIDACLOUD LIMITED",
+      "rtt_ms": 131.96,
+      "success_rate": 1.0,
+      "score": 42.85,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:193.134.209.165:443"
+    },
+    {
+      "rank": 24,
       "endpoint": "140.115.53.51:443",
       "ip": "140.115.53.51",
       "port": 443,
@@ -426,176 +486,36 @@
       "city": "平鎮區",
       "isp": "T-NCU.EDU.TW",
       "asn": "AS18420 National Central University",
-      "rtt_ms": 196.23,
+      "rtt_ms": 182.1,
       "success_rate": 1.0,
-      "score": 34.18,
+      "score": 35.64,
       "sources": [
         "zip"
       ],
       "stable_id": "relay:140.115.53.51:443"
     },
     {
-      "rank": 22,
-      "endpoint": "2.27.109.236:443",
-      "ip": "2.27.109.236",
-      "port": 443,
-      "kind": "relay",
-      "region": "HK",
-      "label": "HK",
-      "country": "香港",
-      "city": "屯门",
-      "isp": "Geoscry Network LLC",
-      "asn": "AS402279 Geoscry Network LLC",
-      "rtt_ms": 197.03,
-      "success_rate": 1.0,
-      "score": 34.1,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:2.27.109.236:443"
-    },
-    {
-      "rank": 23,
-      "endpoint": "149.28.135.30:443",
-      "ip": "149.28.135.30",
-      "port": 443,
-      "kind": "relay",
-      "region": "SG",
-      "label": "SG",
-      "country": "新加坡",
-      "city": "新加坡",
-      "isp": "The Constant Company",
-      "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 200.59,
-      "success_rate": 1.0,
-      "score": 33.77,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:149.28.135.30:443"
-    },
-    {
-      "rank": 24,
-      "endpoint": "139.180.144.145:443",
-      "ip": "139.180.144.145",
-      "port": 443,
-      "kind": "relay",
-      "region": "SG",
-      "label": "SG",
-      "country": "新加坡",
-      "city": "新加坡",
-      "isp": "SGP VULTR",
-      "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 201.0,
-      "success_rate": 1.0,
-      "score": 33.73,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:139.180.144.145:443"
-    },
-    {
       "rank": 25,
-      "endpoint": "134.185.87.38:443",
-      "ip": "134.185.87.38",
+      "endpoint": "207.148.120.87:443",
+      "ip": "207.148.120.87",
       "port": 443,
       "kind": "relay",
       "region": "SG",
       "label": "SG",
       "country": "新加坡",
       "city": "新加坡",
-      "isp": "Oracle Corporation",
-      "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 201.23,
+      "isp": "Choopa",
+      "asn": "AS20473 The Constant Company, LLC",
+      "rtt_ms": 193.81,
       "success_rate": 1.0,
-      "score": 33.71,
+      "score": 34.41,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:134.185.87.38:443"
+      "stable_id": "relay:207.148.120.87:443"
     },
     {
       "rank": 26,
-      "endpoint": "138.2.87.237:443",
-      "ip": "138.2.87.237",
-      "port": 443,
-      "kind": "relay",
-      "region": "SG",
-      "label": "SG",
-      "country": "新加坡",
-      "city": "新加坡",
-      "isp": "Oracle Corporation",
-      "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 202.53,
-      "success_rate": 1.0,
-      "score": 33.59,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:138.2.87.237:443"
-    },
-    {
-      "rank": 27,
-      "endpoint": "161.118.219.55:443",
-      "ip": "161.118.219.55",
-      "port": 443,
-      "kind": "relay",
-      "region": "SG",
-      "label": "SG",
-      "country": "新加坡",
-      "city": "新加坡",
-      "isp": "Oracle Corporation",
-      "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 202.95,
-      "success_rate": 1.0,
-      "score": 33.55,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:161.118.219.55:443"
-    },
-    {
-      "rank": 28,
-      "endpoint": "139.180.135.10:443",
-      "ip": "139.180.135.10",
-      "port": 443,
-      "kind": "relay",
-      "region": "SG",
-      "label": "SG",
-      "country": "新加坡",
-      "city": "新加坡",
-      "isp": "SGP VULTR",
-      "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 209.7,
-      "success_rate": 1.0,
-      "score": 32.97,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:139.180.135.10:443"
-    },
-    {
-      "rank": 29,
-      "endpoint": "2.27.109.35:443",
-      "ip": "2.27.109.35",
-      "port": 443,
-      "kind": "relay",
-      "region": "HK",
-      "label": "HK",
-      "country": "香港",
-      "city": "屯门",
-      "isp": "Geoscry Network LLC",
-      "asn": "AS402279 Geoscry Network LLC",
-      "rtt_ms": 212.85,
-      "success_rate": 1.0,
-      "score": 32.7,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:2.27.109.35:443"
-    },
-    {
-      "rank": 30,
       "endpoint": "139.180.152.37:443",
       "ip": "139.180.152.37",
       "port": 443,
@@ -606,156 +526,56 @@
       "city": "新加坡",
       "isp": "SGP VULTR",
       "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 214.67,
+      "rtt_ms": 194.5,
       "success_rate": 1.0,
-      "score": 32.56,
+      "score": 34.35,
       "sources": [
         "zip"
       ],
       "stable_id": "relay:139.180.152.37:443"
     },
     {
-      "rank": 31,
-      "endpoint": "45.192.204.64:443",
-      "ip": "45.192.204.64",
-      "port": 443,
-      "kind": "relay",
-      "region": "HK",
-      "label": "HK",
-      "country": "香港",
-      "city": "香港",
-      "isp": "Akile LTD",
-      "asn": "AS61112 AkileCloud Network",
-      "rtt_ms": 288.79,
-      "success_rate": 1.0,
-      "score": 28.37,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:45.192.204.64:443"
-    },
-    {
-      "rank": 32,
-      "endpoint": "45.39.199.98:443",
-      "ip": "45.39.199.98",
-      "port": 443,
-      "kind": "relay",
-      "region": "HK",
-      "label": "HK",
-      "country": "香港",
-      "city": "香港",
-      "isp": "Ipxo LLC",
-      "asn": "AS61112 AkileCloud Network",
-      "rtt_ms": 294.96,
-      "success_rate": 1.0,
-      "score": 28.14,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:45.39.199.98:443"
-    },
-    {
-      "rank": 33,
-      "endpoint": "83.147.14.62:8443",
-      "ip": "83.147.14.62",
-      "port": 8443,
-      "kind": "relay",
-      "region": "TW",
-      "label": "TW",
-      "country": "台湾",
-      "city": "台北市",
-      "isp": "Akile LTD",
-      "asn": "AS61112 AkileCloud Network",
-      "rtt_ms": 309.29,
-      "success_rate": 1.0,
-      "score": 27.67,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:83.147.14.62:8443"
-    },
-    {
-      "rank": 34,
-      "endpoint": "141.11.86.163:443",
-      "ip": "141.11.86.163",
-      "port": 443,
-      "kind": "relay",
-      "region": "TW",
-      "label": "TW",
-      "country": "中華民國",
-      "city": "臺北市",
-      "isp": "AKILE LTD",
-      "asn": "AS61112 AKILE LTD",
-      "rtt_ms": 311.73,
-      "success_rate": 1.0,
-      "score": 27.59,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:141.11.86.163:443"
-    },
-    {
-      "rank": 35,
-      "endpoint": "140.235.39.19:443",
-      "ip": "140.235.39.19",
-      "port": 443,
-      "kind": "relay",
-      "region": "TW",
-      "label": "TW",
-      "country": "台湾",
-      "city": "台北市",
-      "isp": "Sunoaki Network LLC",
-      "asn": "AS212336 ByteVirt LLC",
-      "rtt_ms": 311.96,
-      "success_rate": 1.0,
-      "score": 27.58,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:140.235.39.19:443"
-    },
-    {
-      "rank": 36,
-      "endpoint": "83.147.15.84:443",
-      "ip": "83.147.15.84",
-      "port": 443,
-      "kind": "relay",
-      "region": "TW",
-      "label": "TW",
-      "country": "台湾",
-      "city": "台北市",
-      "isp": "Akile LTD",
-      "asn": "AS61112 AkileCloud Network",
-      "rtt_ms": 317.99,
-      "success_rate": 1.0,
-      "score": 27.41,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:83.147.15.84:443"
-    },
-    {
-      "rank": 37,
-      "endpoint": "146.56.151.92:443",
-      "ip": "146.56.151.92",
+      "rank": 27,
+      "endpoint": "43.164.132.109:443",
+      "ip": "43.164.132.109",
       "port": 443,
       "kind": "relay",
       "region": "KR",
       "label": "KR",
       "country": "韩国",
       "city": "首尔特别市",
-      "isp": "Oracle Corporation",
-      "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 333.04,
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "asn": "AS132203 Tencent Building, Kejizhongyi Avenue",
+      "rtt_ms": 196.4,
       "success_rate": 1.0,
-      "score": 27.01,
+      "score": 34.16,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:146.56.151.92:443"
+      "stable_id": "relay:43.164.132.109:443"
     },
     {
-      "rank": 38,
+      "rank": 28,
+      "endpoint": "195.85.19.136:443",
+      "ip": "195.85.19.136",
+      "port": 443,
+      "kind": "relay",
+      "region": "SG",
+      "label": "SG",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "Leaseweb Singapore Pte. Ltd.",
+      "asn": "AS59253 LEASEWEB SINGAPORE PTE. LTD.",
+      "rtt_ms": 196.81,
+      "success_rate": 1.0,
+      "score": 34.12,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:195.85.19.136:443"
+    },
+    {
+      "rank": 29,
       "endpoint": "130.94.29.155:443",
       "ip": "130.94.29.155",
       "port": 443,
@@ -766,78 +586,138 @@
       "city": "首尔特别市",
       "isp": "Light Node Limited",
       "asn": "AS154177 LIGHT NODE LIMITED",
-      "rtt_ms": 344.87,
+      "rtt_ms": 198.33,
       "success_rate": 1.0,
-      "score": 26.74,
+      "score": 33.98,
       "sources": [
         "zip"
       ],
       "stable_id": "relay:130.94.29.155:443"
     },
     {
-      "rank": 39,
-      "endpoint": "64.110.82.71:443",
-      "ip": "64.110.82.71",
+      "rank": 30,
+      "endpoint": "185.126.80.79:443",
+      "ip": "185.126.80.79",
       "port": 443,
       "kind": "relay",
-      "region": "KR",
-      "label": "KR",
-      "country": "韩国",
-      "city": "首尔特别市",
-      "isp": "Oracle Corporation",
-      "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 348.14,
+      "region": "SG",
+      "label": "SG",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "Akile LTD",
+      "asn": "AS61112 AkileCloud Network",
+      "rtt_ms": 203.44,
       "success_rate": 1.0,
-      "score": 26.67,
+      "score": 33.51,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:64.110.82.71:443"
+      "stable_id": "relay:185.126.80.79:443"
     },
     {
-      "rank": 40,
-      "endpoint": "146.56.188.74:443",
-      "ip": "146.56.188.74",
+      "rank": 31,
+      "endpoint": "139.180.159.58:443",
+      "ip": "139.180.159.58",
       "port": 443,
       "kind": "relay",
-      "region": "KR",
-      "label": "KR",
-      "country": "韩国",
-      "city": "首尔特别市",
-      "isp": "Oracle Corporation",
-      "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 357.99,
-      "success_rate": 1.0,
-      "score": 26.47,
-      "sources": [
-        "zip"
-      ],
-      "stable_id": "relay:146.56.188.74:443"
-    },
-    {
-      "rank": 41,
-      "endpoint": "158.247.220.241:443",
-      "ip": "158.247.220.241",
-      "port": 443,
-      "kind": "relay",
-      "region": "KR",
-      "label": "KR",
-      "country": "韩国",
-      "city": "首尔特别市",
-      "isp": "The Constant Company, LLC",
+      "region": "SG",
+      "label": "SG",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "SGP VULTR",
       "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 403.59,
+      "rtt_ms": 204.8,
       "success_rate": 1.0,
-      "score": 25.77,
+      "score": 33.39,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:158.247.220.241:443"
+      "stable_id": "relay:139.180.159.58:443"
     },
     {
-      "rank": 42,
-      "endpoint": "168.107.59.24:443",
-      "ip": "168.107.59.24",
+      "rank": 32,
+      "endpoint": "207.148.73.18:443",
+      "ip": "207.148.73.18",
+      "port": 443,
+      "kind": "relay",
+      "region": "SG",
+      "label": "SG",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "SGP VULTR",
+      "asn": "AS20473 The Constant Company, LLC",
+      "rtt_ms": 204.74,
+      "success_rate": 1.0,
+      "score": 33.39,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:207.148.73.18:443"
+    },
+    {
+      "rank": 33,
+      "endpoint": "139.180.154.75:443",
+      "ip": "139.180.154.75",
+      "port": 443,
+      "kind": "relay",
+      "region": "SG",
+      "label": "SG",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "SGP VULTR",
+      "asn": "AS20473 The Constant Company, LLC",
+      "rtt_ms": 205.13,
+      "success_rate": 1.0,
+      "score": 33.36,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:139.180.154.75:443"
+    },
+    {
+      "rank": 34,
+      "endpoint": "185.81.28.7:443",
+      "ip": "185.81.28.7",
+      "port": 443,
+      "kind": "relay",
+      "region": "SG",
+      "label": "SG",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "Akile LTD",
+      "asn": "AS61112 AkileCloud Network",
+      "rtt_ms": 211.06,
+      "success_rate": 1.0,
+      "score": 32.85,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:185.81.28.7:443"
+    },
+    {
+      "rank": 35,
+      "endpoint": "139.180.212.225:8443",
+      "ip": "139.180.212.225",
+      "port": 8443,
+      "kind": "relay",
+      "region": "SG",
+      "label": "SG",
+      "country": "新加坡",
+      "city": "新加坡",
+      "isp": "SGP VULTR",
+      "asn": "AS20473 The Constant Company, LLC",
+      "rtt_ms": 214.89,
+      "success_rate": 1.0,
+      "score": 32.54,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:139.180.212.225:8443"
+    },
+    {
+      "rank": 36,
+      "endpoint": "168.107.36.254:443",
+      "ip": "168.107.36.254",
       "port": 443,
       "kind": "relay",
       "region": "KR",
@@ -846,18 +726,18 @@
       "city": "春川市",
       "isp": "Oracle Corporation",
       "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 388.19,
+      "rtt_ms": 279.09,
       "success_rate": 1.0,
-      "score": 25.97,
+      "score": 28.76,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:168.107.59.24:443"
+      "stable_id": "relay:168.107.36.254:443"
     },
     {
-      "rank": 43,
-      "endpoint": "152.67.210.234:443",
-      "ip": "152.67.210.234",
+      "rank": 37,
+      "endpoint": "140.245.65.122:443",
+      "ip": "140.245.65.122",
       "port": 443,
       "kind": "relay",
       "region": "KR",
@@ -866,155 +746,273 @@
       "city": "春川市",
       "isp": "Oracle Corporation",
       "asn": "AS31898 Oracle Corporation",
-      "rtt_ms": 393.24,
+      "rtt_ms": 290.38,
       "success_rate": 1.0,
-      "score": 25.9,
+      "score": 28.31,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:152.67.210.234:443"
+      "stable_id": "relay:140.245.65.122:443"
     },
     {
-      "rank": 44,
-      "endpoint": "141.164.34.161:8443",
-      "ip": "141.164.34.161",
+      "rank": 38,
+      "endpoint": "193.122.119.241:443",
+      "ip": "193.122.119.241",
+      "port": 443,
+      "kind": "relay",
+      "region": "KR",
+      "label": "KR",
+      "country": "韩国",
+      "city": "首尔特别市",
+      "isp": "Oracle Corporation",
+      "asn": "AS31898 Oracle Corporation",
+      "rtt_ms": 376.94,
+      "success_rate": 1.0,
+      "score": 26.14,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:193.122.119.241:443"
+    },
+    {
+      "rank": 39,
+      "endpoint": "64.110.79.66:8443",
+      "ip": "64.110.79.66",
       "port": 8443,
       "kind": "relay",
       "region": "KR",
       "label": "KR",
       "country": "韩国",
       "city": "首尔特别市",
-      "isp": "KOR VULTR",
-      "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 406.43,
+      "isp": "Oracle Corporation",
+      "asn": "AS31898 Oracle Corporation",
+      "rtt_ms": 377.6,
       "success_rate": 1.0,
-      "score": 25.74,
+      "score": 26.13,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:141.164.34.161:8443"
+      "stable_id": "relay:64.110.79.66:8443"
     },
     {
-      "rank": 45,
-      "endpoint": "64.176.230.50:443",
-      "ip": "64.176.230.50",
+      "rank": 40,
+      "endpoint": "64.110.70.64:443",
+      "ip": "64.110.70.64",
       "port": 443,
       "kind": "relay",
       "region": "KR",
       "label": "KR",
       "country": "韩国",
       "city": "首尔特别市",
-      "isp": "The Constant Company, LLC",
-      "asn": "AS20473 The Constant Company, LLC",
-      "rtt_ms": 414.68,
+      "isp": "Oracle Corporation",
+      "asn": "AS31898 Oracle Corporation",
+      "rtt_ms": 388.93,
       "success_rate": 1.0,
-      "score": 25.64,
+      "score": 25.96,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:64.176.230.50:443"
+      "stable_id": "relay:64.110.70.64:443"
     },
     {
-      "rank": 46,
-      "endpoint": "13.114.101.22:443",
-      "ip": "13.114.101.22",
+      "rank": 41,
+      "endpoint": "193.122.115.184:443",
+      "ip": "193.122.115.184",
+      "port": 443,
+      "kind": "relay",
+      "region": "KR",
+      "label": "KR",
+      "country": "韩国",
+      "city": "首尔特别市",
+      "isp": "Oracle Corporation",
+      "asn": "AS31898 Oracle Corporation",
+      "rtt_ms": 391.71,
+      "success_rate": 1.0,
+      "score": 25.92,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:193.122.115.184:443"
+    },
+    {
+      "rank": 42,
+      "endpoint": "141.11.86.150:8443",
+      "ip": "141.11.86.150",
+      "port": 8443,
+      "kind": "relay",
+      "region": "TW",
+      "label": "TW",
+      "country": "中華民國",
+      "city": "臺北市",
+      "isp": "AKILE LTD",
+      "asn": "AS61112 AKILE LTD",
+      "rtt_ms": 425.01,
+      "success_rate": 1.0,
+      "score": 25.54,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:141.11.86.150:8443"
+    },
+    {
+      "rank": 43,
+      "endpoint": "151.242.188.249:443",
+      "ip": "151.242.188.249",
+      "port": 443,
+      "kind": "relay",
+      "region": "TW",
+      "label": "TW",
+      "country": "台湾",
+      "city": "台北市",
+      "isp": "ByteVirt LLC",
+      "asn": "AS212336 ByteVirt LLC",
+      "rtt_ms": 427.97,
+      "success_rate": 1.0,
+      "score": 25.51,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:151.242.188.249:443"
+    },
+    {
+      "rank": 44,
+      "endpoint": "140.235.39.162:443",
+      "ip": "140.235.39.162",
+      "port": 443,
+      "kind": "relay",
+      "region": "TW",
+      "label": "TW",
+      "country": "台湾",
+      "city": "台北市",
+      "isp": "ByteVirt LLC",
+      "asn": "AS212336 ByteVirt LLC",
+      "rtt_ms": 1647.06,
+      "success_rate": 0.33,
+      "score": 10.53,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:140.235.39.162:443"
+    },
+    {
+      "rank": 45,
+      "endpoint": "35.78.169.69:443",
+      "ip": "35.78.169.69",
       "port": 443,
       "kind": "relay",
       "region": "JP",
       "label": "JP",
       "country": "日本",
       "city": "東京都",
-      "isp": "Amazon Technologies Inc",
+      "isp": "Amazon.com, Inc.",
       "asn": "AS16509 Amazon.com, Inc.",
-      "rtt_ms": 124.04,
+      "rtt_ms": 110.74,
       "success_rate": 1.0,
-      "score": 44.35,
+      "score": 47.17,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:13.114.101.22:443"
+      "stable_id": "relay:35.78.169.69:443"
+    },
+    {
+      "rank": 46,
+      "endpoint": "54.199.129.8:443",
+      "ip": "54.199.129.8",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "東京都",
+      "isp": "Amazon.com, Inc.",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 112.3,
+      "success_rate": 1.0,
+      "score": 46.82,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:54.199.129.8:443"
     },
     {
       "rank": 47,
-      "endpoint": "140.235.37.157:443",
-      "ip": "140.235.37.157",
+      "endpoint": "13.158.71.221:443",
+      "ip": "13.158.71.221",
       "port": 443,
       "kind": "relay",
       "region": "JP",
       "label": "JP",
       "country": "日本",
-      "city": "东京",
-      "isp": "ByteVirt LLC",
-      "asn": "AS212336 ByteVirt LLC",
-      "rtt_ms": 145.51,
+      "city": "東京都",
+      "isp": "Amazon.com",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 113.4,
       "success_rate": 1.0,
-      "score": 40.53,
+      "score": 46.58,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:140.235.37.157:443"
+      "stable_id": "relay:13.158.71.221:443"
     },
     {
       "rank": 48,
-      "endpoint": "103.238.129.130:443",
-      "ip": "103.238.129.130",
+      "endpoint": "52.192.191.112:443",
+      "ip": "52.192.191.112",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "東京都",
+      "isp": "Amazon Technologies Inc.",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 114.86,
+      "success_rate": 1.0,
+      "score": 46.26,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:52.192.191.112:443"
+    },
+    {
+      "rank": 49,
+      "endpoint": "13.230.247.88:443",
+      "ip": "13.230.247.88",
+      "port": 443,
+      "kind": "relay",
+      "region": "JP",
+      "label": "JP",
+      "country": "日本",
+      "city": "東京都",
+      "isp": "Amazon.com, Inc.",
+      "asn": "AS16509 Amazon.com, Inc.",
+      "rtt_ms": 118.86,
+      "success_rate": 1.0,
+      "score": 45.41,
+      "sources": [
+        "zip"
+      ],
+      "stable_id": "relay:13.230.247.88:443"
+    },
+    {
+      "rank": 50,
+      "endpoint": "14.137.235.154:443",
+      "ip": "14.137.235.154",
       "port": 443,
       "kind": "relay",
       "region": "JP",
       "label": "JP",
       "country": "日本",
       "city": "东京",
-      "isp": "Interscale Inc",
-      "asn": "AS401443 WAP.AC LLC",
-      "rtt_ms": 146.98,
+      "isp": "Internet Initiative Japan Inc.",
+      "asn": "AS2497 Internet Initiative Japan Inc.",
+      "rtt_ms": 122.13,
       "success_rate": 1.0,
-      "score": 40.3,
+      "score": 44.73,
       "sources": [
         "zip"
       ],
-      "stable_id": "relay:103.238.129.130:443"
-    },
-    {
-      "rank": 49,
-      "endpoint": "104.18.39.97",
-      "ip": "104.18.39.97",
-      "port": null,
-      "kind": "cf",
-      "region": null,
-      "label": "",
-      "country": "加拿大",
-      "city": "多伦多",
-      "isp": "Cloudflare, Inc.",
-      "asn": "AS13335 Cloudflare, Inc.",
-      "rtt_ms": 178.85,
-      "success_rate": 1.0,
-      "score": 39.51,
-      "sources": [
-        "addr-164746",
-        "ip164746"
-      ],
-      "stable_id": "cf:104.18.39.97"
-    },
-    {
-      "rank": 50,
-      "endpoint": "104.18.46.48",
-      "ip": "104.18.46.48",
-      "port": null,
-      "kind": "cf",
-      "region": null,
-      "label": "",
-      "country": "加拿大",
-      "city": "多伦多",
-      "isp": "Cloudflare, Inc.",
-      "asn": "AS13335 Cloudflare, Inc.",
-      "rtt_ms": 185.36,
-      "success_rate": 1.0,
-      "score": 38.79,
-      "sources": [
-        "addr-164746",
-        "ip164746"
-      ],
-      "stable_id": "cf:104.18.46.48"
+      "stable_id": "relay:14.137.235.154:443"
     }
   ]
 }

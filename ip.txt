@@ -1,50 +1,50 @@
-103.143.81.178:443#HK-1-Lucidacloud Limited
-193.134.209.165:443#HK-2-Lucidacloud Limited
-45.152.65.100:443#HK-3-Lucidacloud Limited
-149.104.27.213:443#HK-4-Cogent Communications
-161.117.181.127:443#SG-5-Alibaba.com Singapore E-Commerce Private Limited
+149.104.6.15:443#HK-1-Cogent Communications
+149.104.27.213:443#HK-2-Cogent Communications
+38.147.171.13:443#HK-3-Lucidacloud Limited
+149.104.28.62:8443#HK-4-Cogent Communications
+122.10.119.252:443#HK-5-XinYuan Interconnect (Hong Kong) Ltd
 123.111.169.70:443#KR-6-SK Broadband Co Ltd
-38.55.198.250:443#HK-7-Cogent Communications
-13.158.71.221:443#JP-8-Amazon.com
-13.230.247.88:443#JP-9-Amazon.com, Inc.
-13.196.179.169:443#JP-10-Amazon.com, Inc.
-103.167.151.85:8443#SG-11-HostHatch
-160.16.120.16:443#JP-12-SAKURA Internet Inc.
-14.137.235.154:443#JP-13-Internet Initiative Japan Inc.
-13.231.221.179:443#JP-14-Amazon.com, Inc.
-126.217.78.118:443#JP-15-SoftBank Corp.
-13.115.139.162:443#JP-16-Amazon Technologies Inc
-13.231.172.130:443#JP-17-Amazon.com, Inc.
-103.201.130.126:443#JP-18-xTom Limited
-139.180.159.58:443#SG-19-SGP VULTR
-2.27.132.136:443#HK-20-Geoscry Network LLC
-140.115.53.51:443#TW-21-T-NCU.EDU.TW
-2.27.109.236:443#HK-22-Geoscry Network LLC
-149.28.135.30:443#SG-23-The Constant Company
-139.180.144.145:443#SG-24-SGP VULTR
-134.185.87.38:443#SG-25-Oracle Corporation
-138.2.87.237:443#SG-26-Oracle Corporation
-161.118.219.55:443#SG-27-Oracle Corporation
-139.180.135.10:443#SG-28-SGP VULTR
-2.27.109.35:443#HK-29-Geoscry Network LLC
-139.180.152.37:443#SG-30-SGP VULTR
-45.192.204.64:443#HK-31-Akile LTD
-45.39.199.98:443#HK-32-Ipxo LLC
-83.147.14.62:8443#TW-33-Akile LTD
-141.11.86.163:443#TW-34-AKILE LTD
-140.235.39.19:443#TW-35-Sunoaki Network LLC
-83.147.15.84:443#TW-36-Akile LTD
-146.56.151.92:443#KR-37-Oracle Corporation
-130.94.29.155:443#KR-38-Light Node Limited
-64.110.82.71:443#KR-39-Oracle Corporation
-146.56.188.74:443#KR-40-Oracle Corporation
-158.247.220.241:443#KR-41-The Constant Company, LLC
-168.107.59.24:443#KR-42-Oracle Corporation
-152.67.210.234:443#KR-43-Oracle Corporation
-141.164.34.161:8443#KR-44-KOR VULTR
-64.176.230.50:443#KR-45-The Constant Company, LLC
-13.114.101.22:443#JP-46-Amazon Technologies Inc
-140.235.37.157:443#JP-47-ByteVirt LLC
-103.238.129.130:443#JP-48-Interscale Inc
-104.18.39.97#CF-49-Cloudflare, Inc.
-104.18.46.48#CF-50-Cloudflare, Inc.
+123.111.169.70:2053#KR-7-SK Broadband Co Ltd
+126.217.78.118:443#JP-8-SoftBank Corp.
+38.190.210.250:443#HK-9-Cogent Communications
+45.78.54.153:8443#JP-10-IT7 Networks Inc
+147.79.20.177:443#JP-11-ByteVirt LLC
+35.74.79.196:443#JP-12-Amazon.com, Inc.
+13.231.221.179:443#JP-13-Amazon.com, Inc.
+45.192.201.140:443#JP-14-Acck LLC
+13.231.172.130:443#JP-15-Amazon.com, Inc.
+13.158.86.30:443#JP-16-Amazon.com
+54.168.245.61:443#JP-17-Amazon Technologies Inc.
+35.78.243.103:443#JP-18-Amazon.com, Inc.
+103.69.128.221:443#HK-19-SIBERFY (PRIVATE) LIMITED
+103.167.151.85:8443#SG-20-HostHatch
+45.135.119.123:443#HK-21-Xnnet LLC
+68.64.182.205:443#HK-22-LucidaCloud Limited
+193.134.209.165:443#HK-23-Lucidacloud Limited
+140.115.53.51:443#TW-24-T-NCU.EDU.TW
+207.148.120.87:443#SG-25-Choopa
+139.180.152.37:443#SG-26-SGP VULTR
+43.164.132.109:443#KR-27-Shenzhen Tencent Computer Systems Company Limited
+195.85.19.136:443#SG-28-Leaseweb Singapore Pte. Ltd.
+130.94.29.155:443#KR-29-Light Node Limited
+185.126.80.79:443#SG-30-Akile LTD
+139.180.159.58:443#SG-31-SGP VULTR
+207.148.73.18:443#SG-32-SGP VULTR
+139.180.154.75:443#SG-33-SGP VULTR
+185.81.28.7:443#SG-34-Akile LTD
+139.180.212.225:8443#SG-35-SGP VULTR
+168.107.36.254:443#KR-36-Oracle Corporation
+140.245.65.122:443#KR-37-Oracle Corporation
+193.122.119.241:443#KR-38-Oracle Corporation
+64.110.79.66:8443#KR-39-Oracle Corporation
+64.110.70.64:443#KR-40-Oracle Corporation
+193.122.115.184:443#KR-41-Oracle Corporation
+141.11.86.150:8443#TW-42-AKILE LTD
+151.242.188.249:443#TW-43-ByteVirt LLC
+140.235.39.162:443#TW-44-ByteVirt LLC
+35.78.169.69:443#JP-45-Amazon.com, Inc.
+54.199.129.8:443#JP-46-Amazon.com, Inc.
+13.158.71.221:443#JP-47-Amazon.com
+52.192.191.112:443#JP-48-Amazon Technologies Inc.
+13.230.247.88:443#JP-49-Amazon.com, Inc.
+14.137.235.154:443#JP-50-Internet Initiative Japan Inc.

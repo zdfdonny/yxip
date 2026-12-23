@@ -15,20 +15,12 @@
   "query": "103.167.151.85",
   "status": "success"
  },
- "103.201.130.126": {
-  "as": "AS3258 xTom Japan Corporation",
-  "city": "東京都",
-  "country": "日本",
-  "isp": "xTom Limited",
-  "query": "103.201.130.126",
-  "status": "success"
- },
- "103.238.129.130": {
-  "as": "AS401443 WAP.AC LLC",
-  "city": "东京",
-  "country": "日本",
-  "isp": "Interscale Inc",
-  "query": "103.238.129.130",
+ "103.69.128.221": {
+  "as": "AS43969 Prinode AB",
+  "city": "拉合尔",
+  "country": "巴基斯坦",
+  "isp": "SIBERFY (PRIVATE) LIMITED",
+  "query": "103.69.128.221",
   "status": "success"
  },
  "104.16.105.166": {
@@ -87,22 +79,6 @@
   "query": "104.18.189.153",
   "status": "success"
  },
- "104.18.39.97": {
-  "as": "AS13335 Cloudflare, Inc.",
-  "city": "多伦多",
-  "country": "加拿大",
-  "isp": "Cloudflare, Inc.",
-  "query": "104.18.39.97",
-  "status": "success"
- },
- "104.18.46.48": {
-  "as": "AS13335 Cloudflare, Inc.",
-  "city": "多伦多",
-  "country": "加拿大",
-  "isp": "Cloudflare, Inc.",
-  "query": "104.18.46.48",
-  "status": "success"
- },
  "104.18.89.52": {
   "as": "AS13335 Cloudflare, Inc.",
   "city": "多伦多",
@@ -143,12 +119,12 @@
   "query": "104.26.8.117",
   "status": "success"
  },
- "116.251.217.65": {
-  "as": "AS59211 OneAsiaHost",
-  "city": "新加坡",
-  "country": "新加坡",
-  "isp": "OneAsiaHost",
-  "query": "116.251.217.65",
+ "122.10.119.252": {
+  "as": "AS24544 Law's Cloud Infrastructure Limited",
+  "city": "旺角",
+  "country": "香港",
+  "isp": "XinYuan Interconnect (Hong Kong) Ltd",
+  "query": "122.10.119.252",
   "status": "success"
  },
  "123.111.169.70": {
@@ -167,22 +143,6 @@
   "query": "126.217.78.118",
   "status": "success"
  },
- "129.121.129.25": {
-  "as": "AS31898 Oracle Corporation",
-  "city": "新加坡",
-  "country": "新加坡",
-  "isp": "Oracle Corporation",
-  "query": "129.121.129.25",
-  "status": "success"
- },
- "13.114.101.22": {
-  "as": "AS16509 Amazon.com, Inc.",
-  "city": "東京都",
-  "country": "日本",
-  "isp": "Amazon Technologies Inc",
-  "query": "13.114.101.22",
-  "status": "success"
- },
  "13.115.139.162": {
   "as": "AS16509 Amazon.com, Inc.",
   "city": "東京都",
@@ -199,12 +159,12 @@
   "query": "13.158.71.221",
   "status": "success"
  },
- "13.196.179.169": {
+ "13.158.86.30": {
   "as": "AS16509 Amazon.com, Inc.",
   "city": "東京都",
   "country": "日本",
-  "isp": "Amazon.com, Inc.",
-  "query": "13.196.179.169",
+  "isp": "Amazon.com",
+  "query": "13.158.86.30",
   "status": "success"
  },
  "13.230.247.88": {
@@ -279,12 +239,28 @@
   "query": "139.180.152.37",
   "status": "success"
  },
+ "139.180.154.75": {
+  "as": "AS20473 The Constant Company, LLC",
+  "city": "新加坡",
+  "country": "新加坡",
+  "isp": "SGP VULTR",
+  "query": "139.180.154.75",
+  "status": "success"
+ },
  "139.180.159.58": {
   "as": "AS20473 The Constant Company, LLC",
   "city": "新加坡",
   "country": "新加坡",
   "isp": "SGP VULTR",
   "query": "139.180.159.58",
+  "status": "success"
+ },
+ "139.180.212.225": {
+  "as": "AS20473 The Constant Company, LLC",
+  "city": "新加坡",
+  "country": "新加坡",
+  "isp": "SGP VULTR",
+  "query": "139.180.212.225",
   "status": "success"
  },
  "14.137.235.154": {
@@ -311,36 +287,28 @@
   "query": "140.235.37.157",
   "status": "success"
  },
- "140.235.37.72": {
-  "as": "AS212336 ByteVirt LLC",
-  "city": "东京",
-  "country": "日本",
-  "isp": "ByteVirt LLC",
-  "query": "140.235.37.72",
-  "status": "success"
- },
- "140.235.39.19": {
+ "140.235.39.162": {
   "as": "AS212336 ByteVirt LLC",
   "city": "台北市",
   "country": "台湾",
-  "isp": "Sunoaki Network LLC",
-  "query": "140.235.39.19",
+  "isp": "ByteVirt LLC",
+  "query": "140.235.39.162",
   "status": "success"
  },
- "141.11.86.163": {
+ "140.245.65.122": {
+  "as": "AS31898 Oracle Corporation",
+  "city": "春川市",
+  "country": "韩国",
+  "isp": "Oracle Corporation",
+  "query": "140.245.65.122",
+  "status": "success"
+ },
+ "141.11.86.150": {
   "as": "AS61112 AKILE LTD",
   "city": "臺北市",
   "country": "中華民國",
   "isp": "AKILE LTD",
-  "query": "141.11.86.163",
-  "status": "success"
- },
- "141.164.34.161": {
-  "as": "AS20473 The Constant Company, LLC",
-  "city": "首尔特别市",
-  "country": "韩国",
-  "isp": "KOR VULTR",
-  "query": "141.164.34.161",
+  "query": "141.11.86.150",
   "status": "success"
  },
  "141.164.44.60": {
@@ -351,20 +319,12 @@
   "query": "141.164.44.60",
   "status": "success"
  },
- "146.56.151.92": {
-  "as": "AS31898 Oracle Corporation",
-  "city": "首尔特别市",
-  "country": "韩国",
-  "isp": "Oracle Corporation",
-  "query": "146.56.151.92",
-  "status": "success"
- },
- "146.56.188.74": {
-  "as": "AS31898 Oracle Corporation",
-  "city": "首尔特别市",
-  "country": "韩国",
-  "isp": "Oracle Corporation",
-  "query": "146.56.188.74",
+ "147.79.20.177": {
+  "as": "AS212336 ByteVirt LLC",
+  "city": "东京",
+  "country": "日本",
+  "isp": "ByteVirt LLC",
+  "query": "147.79.20.177",
   "status": "success"
  },
  "149.104.27.213": {
@@ -375,20 +335,20 @@
   "query": "149.104.27.213",
   "status": "success"
  },
- "149.28.135.30": {
-  "as": "AS20473 The Constant Company, LLC",
+ "149.104.28.62": {
+  "as": "AS139659 LUCIDACLOUD LIMITED",
   "city": "新加坡",
   "country": "新加坡",
-  "isp": "The Constant Company",
-  "query": "149.28.135.30",
+  "isp": "Cogent Communications",
+  "query": "149.104.28.62",
   "status": "success"
  },
- "149.28.150.210": {
-  "as": "AS20473 The Constant Company, LLC",
+ "149.104.6.15": {
+  "as": "AS932 XNNET LLC",
   "city": "新加坡",
   "country": "新加坡",
-  "isp": "The Constant Company",
-  "query": "149.28.150.210",
+  "isp": "Cogent Communications",
+  "query": "149.104.6.15",
   "status": "success"
  },
  "149.28.159.87": {
@@ -399,28 +359,12 @@
   "query": "149.28.159.87",
   "status": "success"
  },
- "152.67.210.234": {
-  "as": "AS31898 Oracle Corporation",
-  "city": "春川市",
-  "country": "韩国",
-  "isp": "Oracle Corporation",
-  "query": "152.67.210.234",
-  "status": "success"
- },
- "152.69.224.226": {
-  "as": "AS31898 Oracle Corporation",
-  "city": "春川市",
-  "country": "韩国",
-  "isp": "Oracle Corporation",
-  "query": "152.69.224.226",
-  "status": "success"
- },
- "156.244.57.227": {
-  "as": "AS154177 LIGHT NODE LIMITED",
-  "city": "香港",
-  "country": "香港",
-  "isp": "Light Node Limited",
-  "query": "156.244.57.227",
+ "151.242.188.249": {
+  "as": "AS212336 ByteVirt LLC",
+  "city": "台北市",
+  "country": "台湾",
+  "isp": "ByteVirt LLC",
+  "query": "151.242.188.249",
   "status": "success"
  },
  "158.247.220.241": {
@@ -429,30 +373,6 @@
   "country": "韩国",
   "isp": "The Constant Company, LLC",
   "query": "158.247.220.241",
-  "status": "success"
- },
- "160.16.120.16": {
-  "as": "AS9370 SAKURA Internet Inc.",
-  "city": "东京",
-  "country": "日本",
-  "isp": "SAKURA Internet Inc.",
-  "query": "160.16.120.16",
-  "status": "success"
- },
- "161.117.181.127": {
-  "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
-  "city": "新加坡",
-  "country": "新加坡",
-  "isp": "Alibaba.com Singapore E-Commerce Private Limited",
-  "query": "161.117.181.127",
-  "status": "success"
- },
- "161.118.219.55": {
-  "as": "AS31898 Oracle Corporation",
-  "city": "新加坡",
-  "country": "新加坡",
-  "isp": "Oracle Corporation",
-  "query": "161.118.219.55",
   "status": "success"
  },
  "162.159.128.253": {
@@ -503,12 +423,12 @@
   "query": "162.159.61.183",
   "status": "success"
  },
- "168.107.59.24": {
+ "168.107.36.254": {
   "as": "AS31898 Oracle Corporation",
   "city": "春川市",
   "country": "韩国",
   "isp": "Oracle Corporation",
-  "query": "168.107.59.24",
+  "query": "168.107.36.254",
   "status": "success"
  },
  "172.64.229.7": {
@@ -551,12 +471,52 @@
   "query": "173.245.49.194",
   "status": "success"
  },
+ "185.126.80.79": {
+  "as": "AS61112 AkileCloud Network",
+  "city": "新加坡",
+  "country": "新加坡",
+  "isp": "Akile LTD",
+  "query": "185.126.80.79",
+  "status": "success"
+ },
+ "185.81.28.7": {
+  "as": "AS61112 AkileCloud Network",
+  "city": "新加坡",
+  "country": "新加坡",
+  "isp": "Akile LTD",
+  "query": "185.81.28.7",
+  "status": "success"
+ },
+ "193.122.115.184": {
+  "as": "AS31898 Oracle Corporation",
+  "city": "首尔特别市",
+  "country": "韩国",
+  "isp": "Oracle Corporation",
+  "query": "193.122.115.184",
+  "status": "success"
+ },
+ "193.122.119.241": {
+  "as": "AS31898 Oracle Corporation",
+  "city": "首尔特别市",
+  "country": "韩国",
+  "isp": "Oracle Corporation",
+  "query": "193.122.119.241",
+  "status": "success"
+ },
  "193.134.209.165": {
   "as": "AS139659 LUCIDACLOUD LIMITED",
   "city": "香港",
   "country": "香港",
   "isp": "Lucidacloud Limited",
   "query": "193.134.209.165",
+  "status": "success"
+ },
+ "195.85.19.136": {
+  "as": "AS59253 LEASEWEB SINGAPORE PTE. LTD.",
+  "city": "新加坡",
+  "country": "新加坡",
+  "isp": "Leaseweb Singapore Pte. Ltd.",
+  "query": "195.85.19.136",
   "status": "success"
  },
  "198.41.208.224": {
@@ -591,36 +551,132 @@
   "query": "2.27.132.136",
   "status": "success"
  },
- "38.55.198.250": {
+ "207.148.120.87": {
+  "as": "AS20473 The Constant Company, LLC",
+  "city": "新加坡",
+  "country": "新加坡",
+  "isp": "Choopa",
+  "query": "207.148.120.87",
+  "status": "success"
+ },
+ "207.148.73.18": {
+  "as": "AS20473 The Constant Company, LLC",
+  "city": "新加坡",
+  "country": "新加坡",
+  "isp": "SGP VULTR",
+  "query": "207.148.73.18",
+  "status": "success"
+ },
+ "35.74.79.196": {
+  "as": "AS16509 Amazon.com, Inc.",
+  "city": "東京都",
+  "country": "日本",
+  "isp": "Amazon.com, Inc.",
+  "query": "35.74.79.196",
+  "status": "success"
+ },
+ "35.78.169.69": {
+  "as": "AS16509 Amazon.com, Inc.",
+  "city": "東京都",
+  "country": "日本",
+  "isp": "Amazon.com, Inc.",
+  "query": "35.78.169.69",
+  "status": "success"
+ },
+ "35.78.243.103": {
+  "as": "AS16509 Amazon.com, Inc.",
+  "city": "東京都",
+  "country": "日本",
+  "isp": "Amazon.com, Inc.",
+  "query": "35.78.243.103",
+  "status": "success"
+ },
+ "38.147.171.13": {
   "as": "AS139659 LUCIDACLOUD LIMITED",
-  "city": "香港",
+  "city": "旺角",
+  "country": "香港",
+  "isp": "Lucidacloud Limited",
+  "query": "38.147.171.13",
+  "status": "success"
+ },
+ "38.190.210.250": {
+  "as": "AS133199 SonderCloud Limited",
+  "city": "大窝口",
   "country": "香港",
   "isp": "Cogent Communications",
-  "query": "38.55.198.250",
+  "query": "38.190.210.250",
   "status": "success"
  },
- "45.152.65.100": {
-  "as": "AS139659 LUCIDACLOUD LIMITED",
-  "city": "伦敦",
-  "country": "英国",
-  "isp": "Lucidacloud Limited",
-  "query": "45.152.65.100",
+ "43.164.132.109": {
+  "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
+  "city": "首尔特别市",
+  "country": "韩国",
+  "isp": "Shenzhen Tencent Computer Systems Company Limited",
+  "query": "43.164.132.109",
   "status": "success"
  },
- "45.192.204.64": {
-  "as": "AS61112 AkileCloud Network",
-  "city": "香港",
+ "45.135.119.123": {
+  "as": "AS6134 XNNET LLC",
+  "city": "尖沙咀",
   "country": "香港",
-  "isp": "Akile LTD",
-  "query": "45.192.204.64",
+  "isp": "Xnnet LLC",
+  "query": "45.135.119.123",
   "status": "success"
  },
- "45.39.199.98": {
-  "as": "AS61112 AkileCloud Network",
-  "city": "香港",
-  "country": "香港",
-  "isp": "Ipxo LLC",
-  "query": "45.39.199.98",
+ "45.192.201.140": {
+  "as": "AS401615 ACCK LLC",
+  "city": "东京",
+  "country": "日本",
+  "isp": "Acck LLC",
+  "query": "45.192.201.140",
+  "status": "success"
+ },
+ "45.78.54.153": {
+  "as": "AS25820 IT7 Networks Inc",
+  "city": "大阪市",
+  "country": "日本",
+  "isp": "IT7 Networks Inc",
+  "query": "45.78.54.153",
+  "status": "success"
+ },
+ "52.192.191.112": {
+  "as": "AS16509 Amazon.com, Inc.",
+  "city": "東京都",
+  "country": "日本",
+  "isp": "Amazon Technologies Inc.",
+  "query": "52.192.191.112",
+  "status": "success"
+ },
+ "54.168.245.61": {
+  "as": "AS16509 Amazon.com, Inc.",
+  "city": "東京都",
+  "country": "日本",
+  "isp": "Amazon Technologies Inc.",
+  "query": "54.168.245.61",
+  "status": "success"
+ },
+ "54.199.129.8": {
+  "as": "AS16509 Amazon.com, Inc.",
+  "city": "東京都",
+  "country": "日本",
+  "isp": "Amazon.com, Inc.",
+  "query": "54.199.129.8",
+  "status": "success"
+ },
+ "64.110.70.64": {
+  "as": "AS31898 Oracle Corporation",
+  "city": "首尔特别市",
+  "country": "韩国",
+  "isp": "Oracle Corporation",
+  "query": "64.110.70.64",
+  "status": "success"
+ },
+ "64.110.79.66": {
+  "as": "AS31898 Oracle Corporation",
+  "city": "首尔特别市",
+  "country": "韩国",
+  "isp": "Oracle Corporation",
+  "query": "64.110.79.66",
   "status": "success"
  },
  "64.110.82.71": {
@@ -639,20 +695,12 @@
   "query": "64.176.230.50",
   "status": "success"
  },
- "83.147.14.62": {
-  "as": "AS61112 AkileCloud Network",
-  "city": "台北市",
-  "country": "台湾",
-  "isp": "Akile LTD",
-  "query": "83.147.14.62",
-  "status": "success"
- },
- "83.147.15.84": {
-  "as": "AS61112 AkileCloud Network",
-  "city": "台北市",
-  "country": "台湾",
-  "isp": "Akile LTD",
-  "query": "83.147.15.84",
+ "68.64.182.205": {
+  "as": "AS139659 LUCIDACLOUD LIMITED",
+  "city": "香港",
+  "country": "香港",
+  "isp": "LucidaCloud Limited",
+  "query": "68.64.182.205",
   "status": "success"
  }
 }
